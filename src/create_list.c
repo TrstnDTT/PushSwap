@@ -6,7 +6,7 @@
 /*   By: tdecober <tristan.decobert@learner.42.t    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/02 19:14:42 by tdecober          #+#    #+#             */
-/*   Updated: 2026/12/02 19:14:42 by tdecober         ###   ########.fr       */
+/*   Updated: 2026/12/03 15:30:38 by tdecober         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -61,7 +61,7 @@ t_node	*new_node(int value)
 	node->index = 0;
 	return (node);
 }
-
+//si duplicata c une erreur
 int has_duplicate(t_node *stack, int value)
 {
 	while (stack)
