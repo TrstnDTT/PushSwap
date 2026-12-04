@@ -6,7 +6,7 @@
 #    By: tdecober <tristan.decobert@learner.42.t    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/03 14:57:30 by tdecober          #+#    #+#              #
-#    Updated: 2026/12/03 17:15:46 by tdecober         ###   ########.fr        #
+#    Updated: 2026/12/04 16:19:49 by tdecober         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -22,8 +22,11 @@ SRCS	= main.c \
 		  ops/reverse.c \
 		  ops/rotate.c \
 		  ops/swap.c	\
-		  sort/short_sort.c
-		  
+		  sort/short_sort.c	\
+		  sort/simple_sort.c	\
+		  sort/medium_sort.c	\
+		  sort/complex_sort.c
+
 OBJS	= $(SRCS:.c=.o)
 
 all: $(NAME)

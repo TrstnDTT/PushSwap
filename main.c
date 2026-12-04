@@ -6,7 +6,7 @@
 /*   By: tdecober <tristan.decobert@learner.42.t    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/02 16:22:33 by tdecober          #+#    #+#             */
-/*   Updated: 2026/12/03 18:24:08 by tdecober         ###   ########.fr       */
+/*   Updated: 2026/12/04 20:09:00 by tdecober         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -83,7 +83,7 @@ int main(int argc, char **argv)
 		return (0);
 	}
 	print_debug("before", &s);
-	sort(&s);
+	sort(&s, strategy);
 	print_debug("after", &s);
 	// c juste pour print/test ca donc on s'en blc
 	free_stack(&s.a);

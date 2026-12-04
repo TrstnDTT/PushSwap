@@ -6,7 +6,7 @@
 /*   By: tdecober <tristan.decobert@learner.42.t    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 17:06:22 by tdecober          #+#    #+#             */
-/*   Updated: 2026/12/03 18:37:50 by tdecober         ###   ########.fr       */
+/*   Updated: 2026/12/04 16:37:25 by tdecober         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -47,7 +47,7 @@ is sorted already
 */
 
 // step 1: push the biggest to the bottom, step 2: fix the top two
-static void	sort_three(t_stacks *s)
+void	sort_three(t_stacks *s)
 {
 	int	first;
 	int	second;
@@ -92,13 +92,21 @@ int stack_size(t_node *stack)
 	return (i);
 }
 
-void sort(t_stacks *s)
+void sort(t_stacks *s, int strategy)
 {
     int	size;
 
     size = stack_size(s->a);
     if (size == 2)
         sort_two(s);
-    if (size == 3)
+    else if (size == 3)
         sort_three(s);
+	else if (strategy == SIMPLE)
+		simple_sort(s);
+	// else if (strategy == MEDIUM)
+	// 	medium_sort(s);
+	// else if (strategy == COMPLEX)
+	// 	complex_sort(s);
+	// else if (strategy == ADAPTIVE)
+	// 	adaptive_sort(s);
 }

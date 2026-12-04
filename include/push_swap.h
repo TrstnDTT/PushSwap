@@ -6,7 +6,7 @@
 /*   By: tdecober <tristan.decobert@learner.42.t    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/02 13:18:15 by tdecober          #+#    #+#             */
-/*   Updated: 2026/12/03 17:23:27 by tdecober         ###   ########.fr       */
+/*   Updated: 2026/12/04 16:43:11 by tdecober         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -67,6 +67,10 @@ int     is_in_range(long n);
 int		parse_args(int argc, char **argv, int start, t_node **a);
 int     parse_flags(int argc, char **argv, int *strategy, int *bench);
 int		is_sorted(t_stacks *s);
-void	sort(t_stacks *s);
+void	sort(t_stacks *s, int strategy);
 int		stack_size(t_node *stack);
+int		smallest_pos(t_node *stack);
+void	simple_sort(t_stacks *s);
+void	sort_three(t_stacks *s);
+
 #endif
